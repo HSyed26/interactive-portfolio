@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Syed Hussain</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Syed<span>Hussain</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Me</h1>
+        <p>
+          If you would like to discuss opportunities, collaborations, or projects,
+          feel free to reach out using the details or form below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid two-cols contact-layout">
+        <div class="card">
+          <h2>Contact Details</h2>
+          <ul class="contact-list">
+            <li><strong>Name:</strong> Syed Hussain</li>
+            <li><strong>Location:</strong> Hyderabad, Telangana 500005, India</li>
+            <li><strong>Phone:</strong> <a href="tel:+9163038100040">+91 63038100040</a></li>
+            <li><strong>Email:</strong> <a href="mailto:syedhussain4970@gmail.com">syedhussain4970@gmail.com</a></li>
+          </ul>
+
+          <h3>Professional Profiles</h3>
+          <ul class="contact-list">
+            <li><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+          </ul>
+
+          <a href="assets/Syed_Hussain_Resume.pdf" class="btn" download>
+            Download My Resume
+          </a>
+        </div>
+
+        <div class="card">
+          <h2>Send a Message</h2>
+          <!-- For a simple assignment, this can just use mailto: -->
+          <form class="contact-form" action="mailto:syedhussain4970@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Syed Hussain. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:syedhussain4970@gmail.com">Email</a>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        <a href="https://github.com" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
